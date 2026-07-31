@@ -26,6 +26,11 @@
     "table_s9_gap_decomposition.csv": "8784dece982d4ab881261b382f621f1d7e19641fc01ce47a99b513f037540668",
     "table2_primary_effectiveness.csv": "7a37246f9cf1189a862b065806df13f2474ebe973c1fc74ea380500d65ab22e5",
     "table3a_common_core_components.csv": "508bd9ae187b19b4c2d08612b38ad3bf76672554b1fae5fba3cafc68e728fb93",
-    "table3b_design_evidence.csv": "4d3824fa3de0ed98c7c239f0be00f401e582aa2e8f70f312379804775ff766b3"
+    "table3b_design_evidence.csv": "4d3824fa3de0ed98c7c239f0be00f401e582aa2e8f70f312379804775ff766b3",
+    "table_s10_external_v3_blind.csv": "c52fe90b356d6bff03bc05562e1ec28fd964c5a36ef8abdc5050a71fb72a8701",
+    "table_s11_cross_dataset_evidence.csv": "d52f28a88f20f1f71bf659153df9791ce517dfb556422cdf9bfe5f42cd74a333",
+    "table_s12_baseline_comparability.csv": "e76cbb8cbcce24c49dfc7bfda0b0b9054e516086f084c41639a8e9deaa4c3ae0",
+    "ordered_ucac_nrw_external_v3_verdict.json": "84e74839db2ae99e2e10f17317a8efab13adf34653fe8c8f4c6b7ed8bfea2dcb",
+    "ordered_ucac_nrw_external_v3_secondary_analysis.json": "71e0bc30abb586dd392905991e93d8c48bcf0120292adbe2381c858003d6d4fa"
   }
 }

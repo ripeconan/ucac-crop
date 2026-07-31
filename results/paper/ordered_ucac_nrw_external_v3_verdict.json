@@ -1,0 +1,186 @@
+{
+  "best_ablation_aucst_delta": 0.008561738844576117,
+  "checks": {
+    "at_least_50_spatial_blocks": true,
+    "composite_aucst_delta_at_least_0p005": true,
+    "composite_beats_best_ablation_by_0p0005": false,
+    "composite_block_ci_lower_positive": true,
+    "composite_wrong_delta_at_most_0p002": true,
+    "core_coverage_at_least_0p75": true,
+    "earlier_role_overlap_equals_zero": true,
+    "ineligible_exact_hsc_fallback": true,
+    "n_equals_10000": true,
+    "previous_same_aucst_delta_at_least_minus_0p005": true
+  },
+  "components": {
+    "branch_only": {
+      "deltas": {
+        "aucst_delta": 0.008561738844576117,
+        "early_aucst_delta": 0.006597138953639402,
+        "early_wrong_delta": 0.018116666666666663,
+        "final_info_delta": 0.04889040431976319,
+        "mean_wrong_delta": 0.0258,
+        "stable_aucst_delta": 0.0038460070066314253
+      },
+      "method": {
+        "aucst": 0.3256678014584704,
+        "early_aucst": 0.25104917858133713,
+        "early_wrong": 0.07945,
+        "ever_wrong": 0.2672,
+        "final_info": 0.652727184855938,
+        "mean_wrong": 0.16508333333333336
+      },
+      "paired_group_bootstrap": {
+        "aucst_delta": {
+          "ci95": [
+            0.007335031873767999,
+            0.009786576430498652
+          ],
+          "effective_groups": 107,
+          "estimate": 0.008561738844576117,
+          "replicates": 2000,
+          "seed": 20260741
+        },
+        "mean_wrong_delta": {
+          "ci95": [
+            0.022418083739609053,
+            0.029263476679942255
+          ],
+          "effective_groups": 107,
+          "estimate": 0.0258,
+          "replicates": 2000,
+          "seed": 20260742
+        }
+      },
+      "reference": {
+        "aucst": 0.31710606261389435,
+        "early_aucst": 0.24445203962769768,
+        "early_wrong": 0.06133333333333334,
+        "ever_wrong": 0.2332,
+        "final_info": 0.6038367805361747,
+        "mean_wrong": 0.13928333333333334
+      }
+    },
+    "composite": {
+      "deltas": {
+        "aucst_delta": 0.0055683361980245335,
+        "early_aucst_delta": 0.004832108660307195,
+        "early_wrong_delta": -0.02378333333333333,
+        "final_info_delta": -0.0167453084141016,
+        "mean_wrong_delta": -0.03635833333333333,
+        "stable_aucst_delta": 0.004179272449838838
+      },
+      "method": {
+        "aucst": 0.32267439881191884,
+        "early_aucst": 0.24928414828800496,
+        "early_wrong": 0.03755,
+        "ever_wrong": 0.2035,
+        "final_info": 0.5870914721220731,
+        "mean_wrong": 0.102925
+      },
+      "paired_group_bootstrap": {
+        "aucst_delta": {
+          "ci95": [
+            0.00421226344148114,
+            0.006885758588000542
+          ],
+          "effective_groups": 107,
+          "estimate": 0.0055683361980245335,
+          "replicates": 2000,
+          "seed": 20260751
+        },
+        "mean_wrong_delta": {
+          "ci95": [
+            -0.04832861625681709,
+            -0.02608837012650236
+          ],
+          "effective_groups": 107,
+          "estimate": -0.03635833333333333,
+          "replicates": 2000,
+          "seed": 20260752
+        }
+      },
+      "reference": {
+        "aucst": 0.31710606261389435,
+        "early_aucst": 0.24445203962769768,
+        "early_wrong": 0.06133333333333334,
+        "ever_wrong": 0.2332,
+        "final_info": 0.6038367805361747,
+        "mean_wrong": 0.13928333333333334
+      }
+    },
+    "hazard_only": {
+      "deltas": {
+        "aucst_delta": 0.005369045567766324,
+        "early_aucst_delta": 0.004795721916572915,
+        "early_wrong_delta": -0.023649999999999997,
+        "final_info_delta": -0.018485351055860518,
+        "mean_wrong_delta": -0.03443333333333332,
+        "stable_aucst_delta": 0.004222184826963499
+      },
+      "method": {
+        "aucst": 0.32247510818166064,
+        "early_aucst": 0.24924776154427067,
+        "early_wrong": 0.037683333333333326,
+        "ever_wrong": 0.2109,
+        "final_info": 0.5853514294803143,
+        "mean_wrong": 0.10485
+      },
+      "paired_group_bootstrap": {
+        "aucst_delta": {
+          "ci95": [
+            0.004098217537063781,
+            0.006634351535700582
+          ],
+          "effective_groups": 107,
+          "estimate": 0.005369045567766324,
+          "replicates": 2000,
+          "seed": 20260731
+        },
+        "mean_wrong_delta": {
+          "ci95": [
+            -0.04603426445131726,
+            -0.024804108437947472
+          ],
+          "effective_groups": 107,
+          "estimate": -0.03443333333333332,
+          "replicates": 2000,
+          "seed": 20260732
+        }
+      },
+      "reference": {
+        "aucst": 0.31710606261389435,
+        "early_aucst": 0.24445203962769768,
+        "early_wrong": 0.06133333333333334,
+        "ever_wrong": 0.2332,
+        "final_info": 0.6038367805361747,
+        "mean_wrong": 0.13928333333333334
+      }
+    }
+  },
+  "core_coverage": 0.8355,
+  "earlier_role_overlap": 0,
+  "experiment": "complete Ordered UCAC NRW external-v3 blind confirmation",
+  "n": 10000,
+  "n_blocks": 107,
+  "pass": false,
+  "previous_same_rate": 0.5255,
+  "provenance": {
+    "code_sha256": "3ca9fa9f1ec723c0e01443bca38ab6f144cdb3c37fb1acd0d577078643d6996a",
+    "excluded_active_subset_sha256": [
+      "abc5df8e8c8bddd12afc09270ee0ae8523f2a7a04d2af34854cf81ba674ff8a2",
+      "ea8e7edb2f2976a21a9f7f7a4496c7115abc12f325ef28fe5fce55bb120a3918"
+    ],
+    "external_meta_sha256": "6f4c229dbc5c78801c0f4659adff57df659f24b90e14bd6c8b35cae392738978",
+    "prediction_meta_sha256": "8db17eb4c5de42f0749c9eea2248b1e96b84bfaace1f1a80834d614d81bf3d53",
+    "prediction_path": "/home/icdm/ptcr/results/ordered_ucac_nrw_external_v3_20260731/prediction.npz",
+    "prediction_sha256": "f3833fdb19b0b1bacfda62c216d5646da8b7da371908f6352cb9bdb27ae457df",
+    "sealed_labels_sha256": "f502e100dde6ed9228e26990b1e7540a260253739a9dabdfec64f0beb2d4caa9",
+    "source_meta_sha256": "23cb9e9f02e38382eacdec3d7c991d4ec969240059068733c1563c229f2c96d2",
+    "tree_sha256": "3183739b6e1a66961d4f6c963a71b3bdba16a80ed1463b239bf6d7f56f6647a3"
+  },
+  "schema_version": 1,
+  "scope": "ONE_SHOT_PROSPECTIVE_GEOGRAPHIC_CONFIRMATION",
+  "target_opened_once_after_prediction_freeze": true,
+  "verdict": "BLIND_CONFIRMATION_GATE_FAILED"
+}

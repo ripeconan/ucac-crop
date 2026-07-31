@@ -1,0 +1,6 @@
+dataset_role,controller,delta_aucst,delta_mean_wrong,interpretation
+CatCrops,Frozen safe threshold frontier,+0.004895 to +0.005431,-0.003014 to -0.001653,Replicated safety-utility frontier
+NRW external-v2,Geometry-qualified hazard specialisation,+0.019011,-0.001817,Positive frozen geographic confirmation
+NRW external-v3,Composite UCAC,+0.005568,-0.036358,Positive safety transfer; strict superiority gate failed
+Quinton disjoint,Composite UCAC,+0.009863,+0.000175,Independent-field confirmation
+SandboxNL,Exact fallback,0.000000,0.000000,Weak-effect/no-action boundary

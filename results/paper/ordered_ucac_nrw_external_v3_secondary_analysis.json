@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "experiment": "Ordered UCAC NRW external-v3 secondary descriptive analysis",
+  "status": "POST_HOC_DESCRIPTION_OF_FROZEN_ONE_SHOT_PREDICTION",
+  "does_not_change_confirmatory_verdict": true,
+  "population": {
+    "year": 2024,
+    "n_parcels": 10000,
+    "n_spatial_blocks": 107,
+    "core_coverage": 0.8355,
+    "target_labels_reopened": false,
+    "confirmatory_verdict": "BLIND_CONFIRMATION_GATE_FAILED"
+  },
+  "frontier": [
+    {
+      "controller": "reference",
+      "aucst_delta": 0.0,
+      "aucst_ci95": [0.0, 0.0],
+      "mean_wrong_delta": 0.0,
+      "mean_wrong_ci95": [0.0, 0.0],
+      "stable_aucst_delta": 0.0,
+      "early_aucst_delta": 0.0,
+      "early_wrong_delta": 0.0,
+      "final_info_delta": 0.0
+    },
+    {
+      "controller": "hazard_only",
+      "aucst_delta": 0.005369045567766324,
+      "aucst_ci95": [0.004098217537063781, 0.006634351535700582],
+      "mean_wrong_delta": -0.03443333333333332,
+      "mean_wrong_ci95": [-0.04603426445131726, -0.024804108437947472],
+      "stable_aucst_delta": 0.004222184826963499,
+      "early_aucst_delta": 0.004795721916572915,
+      "early_wrong_delta": -0.023649999999999997,
+      "final_info_delta": -0.018485351055860518
+    },
+    {
+      "controller": "branch_only",
+      "aucst_delta": 0.008561738844576117,
+      "aucst_ci95": [0.007335031873767999, 0.009786576430498652],
+      "mean_wrong_delta": 0.0258,
+      "mean_wrong_ci95": [0.022418083739609053, 0.029263476679942255],
+      "stable_aucst_delta": 0.0038460070066314253,
+      "early_aucst_delta": 0.006597138953639402,
+      "early_wrong_delta": 0.018116666666666663,
+      "final_info_delta": 0.04889040431976319
+    },
+    {
+      "controller": "composite",
+      "aucst_delta": 0.0055683361980245335,
+      "aucst_ci95": [0.00421226344148114, 0.006885758588000542],
+      "mean_wrong_delta": -0.03635833333333333,
+      "mean_wrong_ci95": [-0.04832861625681709, -0.02608837012650236],
+      "stable_aucst_delta": 0.004179272449838838,
+      "early_aucst_delta": 0.004832108660307195,
+      "early_wrong_delta": -0.02378333333333333,
+      "final_info_delta": -0.0167453084141016
+    }
+  ],
+  "interpretation": {
+    "primary_positive": true,
+    "safety_positive": true,
+    "composite_beats_branch_only_by_0p0005": false,
+    "claim_supported": "prospective external safety-preserving transfer",
+    "claim_not_supported": "complete composite superiority over branch-only"
+  }
+}
