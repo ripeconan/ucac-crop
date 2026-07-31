@@ -24,6 +24,7 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
+  "h5py>=3.14",
   "numpy>=2.1,<2.2",
   "pandas>=2.2",
   "pyproj>=3.7",
@@ -34,12 +35,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-data = ["h5py>=3.14"]
 figures = ["matplotlib>=3.9"]
 gee = ["earthengine-api>=1.5", "shapely>=2.0"]
 dev = ["pytest>=8.0", "ruff>=0.9"]
 all = [
-  "h5py>=3.14",
   "matplotlib>=3.9",
   "earthengine-api>=1.5",
   "shapely>=2.0",

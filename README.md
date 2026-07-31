@@ -36,7 +36,7 @@ python -m pip install -e ".[dev]"
 ```
 
 On Windows, activate the environment with `.venv\Scripts\activate`.
-Dataset-specific extras are available as `data`, `figures`, and `gee`.
+Optional extras are available as `figures` and `gee`.
 
 ## Quick verification
 
