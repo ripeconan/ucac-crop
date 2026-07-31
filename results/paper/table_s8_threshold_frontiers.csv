@@ -1,0 +1,10 @@
+Dataset,Seed,Threshold points,Threshold range,Selected threshold,Delta AUCST range,Delta wrong range,Action-rate range,Full rows
+CatCrops,0,25,-1 to 0.999,0.1,-0.000066 to +0.010401,-0.003024 to +0.040622,12.41% to 12.91%,supplement data CSV
+CatCrops,42,25,-1 to 0.999,0.1,-0.000071 to +0.010866,-0.004462 to +0.044776,12.24% to 12.74%,supplement data CSV
+CatCrops,7,25,-1 to 0.999,0.1,+0.000395 to +0.010726,-0.003902 to +0.040878,12.41% to 12.95%,supplement data CSV
+NRW,0,25,-1 to 0.999,-1,+0.000000 to +0.004509,+0.000000 to +0.027880,8.02% to 8.42%,supplement data CSV
+NRW,42,25,-1 to 0.999,-1,+0.000000 to +0.003081,+0.000000 to +0.026253,7.91% to 8.25%,supplement data CSV
+NRW,7,25,-1 to 0.999,-1,+0.000000 to +0.003465,+0.000000 to +0.027543,7.76% to 8.15%,supplement data CSV
+SandboxNL,0,25,-1 to 0.999,-1,-0.005111 to +0.004374,-0.000746 to +0.032049,10.33% to 10.73%,supplement data CSV
+SandboxNL,42,25,-1 to 0.999,-1,-0.002161 to +0.004741,-0.000557 to +0.028546,10.30% to 10.69%,supplement data CSV
+SandboxNL,7,25,-1 to 0.999,-1,-0.002912 to +0.006313,-0.000530 to +0.035728,10.31% to 10.79%,supplement data CSV

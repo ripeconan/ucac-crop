@@ -1,0 +1,7 @@
+Dataset,Taxonomy basis,History estimand,Excluded / restricted units,Split unit,Claim boundary
+NRW,official LWK crop-code hierarchy,previous declared crop,geometry-ineligible parcels use fallback,2-km spatial block,hazard-specialisation confirmation; ordered UCAC retrospective
+Quinton,frozen source consensus tree,previous-year crop input,development identities excluded from confirmation,field identity / official fold,branch specialisation confirmation; 2020 robustness
+CatCrops,seed-42 source consensus tree,previous crop and cross-year S2 prior,same-ID target sensitivity reported separately,parcel,development mechanism; 2023 retrospective only
+SandboxNL,official EuroCrops HCAT4 mapping,previous HCAT4 crop,Flevoland excluded before national screen,spatial block,weak-effect / exact-fallback evidence
+EuroCropsML,closed-79 benchmark hierarchy,not available (single year),open-class and spatial sensitivities separate,parcel; spatial sensitivity,not a history-action confirmation dataset
+ZueriCrop,released 3-level crop hierarchy,not available (single year),cross-strip instance contamination purged,instance component,not a rotation-prior estimand

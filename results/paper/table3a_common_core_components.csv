@@ -1,0 +1,7 @@
+Dataset / audit population,Controller,Delta AUCST,Paired 95% interval,Delta mean wrong,Safety,Evidence grade
+"NRW external-v2 inward core (n=8,415)",Hazard only,+0.022592,"[+0.020754, +0.024521]",-0.002159,within guardrail,Retrospective unification audit
+"NRW external-v2 inward core (n=8,415)",Branch action only,+0.025256,"[+0.023315, +0.027322]",+0.021361,UNSAFE,Retrospective unification audit
+"NRW external-v2 inward core (n=8,415)",Ordered UCAC,+0.023710,"[+0.021674, +0.025802]",-0.002179,within guardrail,Retrospective unification audit
+"Quinton 2020 identity-heldout (n=20,720)",Hazard only,+0.001823,"[+0.001003, +0.002661]",-0.019229,within guardrail,Retrospective unification audit
+"Quinton 2020 identity-heldout (n=20,720)",Branch action only,+0.004542,"[+0.004147, +0.004954]",+0.000101,within guardrail,Retrospective unification audit
+"Quinton 2020 identity-heldout (n=20,720)",Ordered UCAC,+0.006311,"[+0.005458, +0.007187]",-0.018995,within guardrail,Retrospective unification audit

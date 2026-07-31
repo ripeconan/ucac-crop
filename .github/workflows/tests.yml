@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python scripts/verify_release.py
+      - run: >-
+          python -m pytest -q
+          tests/test_hsc.py
+          tests/test_rich_action_oracle.py
+          tests/test_branch_local_prior_controller.py
+          tests/test_evaluate_composite_ucac.py
+          tests/test_statistics.py

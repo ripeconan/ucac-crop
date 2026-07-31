@@ -1,0 +1,11 @@
+Audit family,Method / alternative,Settings,Mean AUCST,Mean wrong,Certificate / outcome,Interpretation
+EuroCropsML strong baselines,Policy A′-LTT,27 region-seed cells,0.317627,0.060771,median certified count 17,fixed-split comparator
+EuroCropsML strong baselines,Coarse HSC regression,27 region-seed cells,0.277478,0.047707,median certified count 2,fixed-split comparator
+EuroCropsML strong baselines,Dense HSC,27 region-seed cells,0.312448,0.056137,median certified count 12,fixed-split comparator
+EuroCropsML strong baselines,Confidence-stopping HSC,27 region-seed cells,0.306380,0.060072,median certified count 161,fixed-split comparator
+Controller alternatives,Posterior confidence / entropy / conflict veto,CatCrops development screens,not pooled,not pooled,no stable safe release point,generic uncertainty is not actionability
+Controller alternatives,Permanent current-only release,CatCrops N0,+0.000000,+0.000000,never-release selected,binary action space too narrow
+Controller alternatives,Global attenuation only,Quinton five-fold audit,below branch-local in 5/5 folds,within frozen guards,retained as ablation,branch locality adds value
+Controller alternatives,Branch action without hazard shield,NRW inward core,+0.025256,+0.021361,UNSAFE,ordered hazard first-refusal is required
+Controller alternatives,Single monolithic full-lattice head,NRW seeds 0/7/42,+0.000291 to +0.000782,see run manifest,0/3 frozen gates,ordered action-specific heads retained
+Controller alternatives,Exact matched-risk HSC fallback,NRW / SandboxNL no-action cases,+0.000000,+0.000000,valid selected policy,zero-difference safety boundary

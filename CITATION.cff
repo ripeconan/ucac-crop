@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "UCAC: Counterfactual Action Control for Progressive Crop Recognition"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Ran
+repository-code: "https://github.com/ripeconan/ucac-crop"
+license: MIT
+version: 0.1.0
+date-released: 2026-07-31

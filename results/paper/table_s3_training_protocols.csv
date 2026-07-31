@@ -1,0 +1,6 @@
+Dataset / role,Posterior producer,Seeds,Controller,Selection unit,Risk / certificate,Compute path
+NRW confirmation,compact causal S2 GRU; equal-seed ensemble,"0, 7, 42",frozen geometry-qualified hazard specialisation,source spatial blocks,matched-risk HSC + geometry predicate,GPU backbone training; cached CPU control audit
+Quinton 2019/2020,compact causal pixel-set encoder,"0, 7, 42; ensemble",persistence-3 global / branch-local,development fields,frozen thresholds; field-paired bootstrap,GPU backbone training; cached CPU control audit
+CatCrops mechanism,current-year context-token Transformer,"0, 7, 42; N0 screen seed 6",rich-action oracle; retrospective UCAC frontier,source selection parcels,risk 0.080; fixed source split,existing checkpoints / cached prefix logits
+SandboxNL boundary,orbit-aware prefix-causal GRU,"0, 7, 42; ensemble",frozen actionability / frontier audit,spatial blocks,frozen safe nonzero-action rule,GPU backbone training; cached CPU threshold audit
+EuroCropsML baseline audit,Transformer / GRU / Presto baselines,"0, 1, 2 or 0, 7, 42 by protocol",fixed-split A′-LTT and HSC variants,fixed calibration parcels,iid / finite-population / spatial sensitivity,trained checkpoints + fixed-split evaluation

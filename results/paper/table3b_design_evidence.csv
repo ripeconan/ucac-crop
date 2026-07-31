@@ -1,0 +1,7 @@
+Alternative / ablation,Design question,Evidence,Outcome
+"Posterior confidence, entropy, or conflict veto",Can generic uncertainty identify actionable history harm?,CatCrops screens: no stable safe release operating point,Insufficient; motivates counterfactual action labels
+Permanent release to current-only expert,"Is a binary, irreversible expert switch sufficient?",N0 actionability gate returned never-release under safety constraints,Action space too narrow
+Global attenuation only,Is taxonomy-local control necessary?,Quinton: branch-local exceeded global in 5/5 official folds,Branch-local action retained
+Branch controller without proposal-hazard shield,Can utility recovery alone enforce safety?,NRW core: +0.025256 AUCST but +0.021361 wrong,UNSAFE; ordered shield required
+Single monolithic full-lattice head,Can one shared head replace action-specific ordering?,NRW seeds 0/7/42: +0.000291 to +0.000782; 0/3 gates passed,Rejected; ordered action-specific heads retained
+Exact matched-risk HSC fallback,What happens when no alternative is certifiable?,Generic NRW branch-state and SandboxNL full-action rules selected no action,Retained as a valid zero-difference decision

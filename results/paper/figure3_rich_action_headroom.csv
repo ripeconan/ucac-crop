@@ -1,0 +1,10 @@
+dataset,action,mean_delta_aucst,seeds,all_seeds_branch_beyond_global
+CatCrops,Perfect hold,0.0213353152059641,3,True
+CatCrops,Global attenuation,0.029930227923681125,3,True
+CatCrops,Branch-local,0.0465298167890269,3,True
+NRW,Perfect hold,0.007482191217479822,3,True
+NRW,Global attenuation,0.011390437139476768,3,True
+NRW,Branch-local,0.015210886881759282,3,True
+SandboxNL,Perfect hold,0.02284110132177679,3,True
+SandboxNL,Global attenuation,0.03569619461472878,3,True
+SandboxNL,Branch-local,0.04497611400064267,3,True

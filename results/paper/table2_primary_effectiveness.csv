@@ -1,0 +1,8 @@
+Dataset / setting,Method,n / effective groups,Delta AUCST,Paired 95% interval,Delta mean wrong,Evidence grade,Frozen verdict
+NRW external-v2 (full population),Frozen hazard specialisation,"10,000 parcels / 100 blocks",+0.019011,"[+0.017240, +0.020351]",-0.001817,Untouched geographic confirmation,PASS
+Quinton 2019 (disjoint fields),Frozen persistence-3 branch controller,"10,000 fields",+0.009863,"[+0.009019, +0.010721]",+0.000175,Independent-field confirmation,PASS
+Quinton 2019 (5 official folds),Frozen persistence-3 branch controller,"5/5 folds; 1,947–2,050 fields/fold",+0.004577 to +0.017042,fold bounds +0.003327 to +0.019567,+0.000000 to +0.000408,Official-fold stability audit,5/5 positive and safe
+Quinton 2020 (seed 0),Transferred persistence-3 branch controller,"20,720 fields",+0.004789,"[+0.004369, +0.005239]",+0.000076,Cross-year/backbone robustness,PASS
+Quinton 2020 (seed 7),Transferred persistence-3 branch controller,"20,720 fields",+0.004334,"[+0.003943, +0.004745]",+0.000137,Cross-year/backbone robustness,PASS
+Quinton 2020 (seed 42),Transferred persistence-3 branch controller,"20,720 fields",+0.008623,"[+0.008028, +0.009210]",+0.000547,Cross-year/backbone robustness,PASS
+Quinton 2020 (ensemble),Transferred persistence-3 branch controller,"20,720 fields",+0.004542,"[+0.004145, +0.004920]",+0.000101,Cross-year/backbone robustness,PASS

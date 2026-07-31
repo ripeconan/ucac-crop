@@ -1,0 +1,13 @@
+Evidence block,Setting,Effective fields,Delta AUCST,Paired 95% CI,Delta mean wrong,Stable Delta AUCST,Action rate
+2019 confirmation,2019 defer,10000,+0.000000,"[+0.000000, +0.000000]",+0.000000,+0.000000,15.78%
+2019 confirmation,2019 global,10000,+0.004718,"[+0.004129, +0.005339]",+0.000675,+0.005053,15.88%
+2019 confirmation,2019 branch,10000,+0.009863,"[+0.009019, +0.010721]",+0.000175,+0.008893,16.08%
+2019 official folds,fold 0,1953,+0.017042,"[+0.014576, +0.019567]",+0.000171,+0.016723,not available
+2019 official folds,fold 1,2041,+0.007248,"[+0.005728, +0.008976]",+0.000408,+0.006756,not available
+2019 official folds,fold 2,1947,+0.012371,"[+0.010486, +0.014252]",+0.000000,+0.012631,not available
+2019 official folds,fold 3,2009,+0.008502,"[+0.006917, +0.010228]",+0.000290,+0.005458,not available
+2019 official folds,fold 4,2050,+0.004577,"[+0.003327, +0.006045]",+0.000000,+0.003292,not available
+2020 robustness,seed 0,20720,+0.004789,"[+0.004369, +0.005239]",+0.000076,+0.002152,not available
+2020 robustness,seed 7,20720,+0.004334,"[+0.003943, +0.004745]",+0.000137,+0.002001,not available
+2020 robustness,seed 42,20720,+0.008623,"[+0.008028, +0.009210]",+0.000547,+0.004421,not available
+2020 robustness,ensemble,20720,+0.004542,"[+0.004145, +0.004920]",+0.000101,+0.000864,not available
