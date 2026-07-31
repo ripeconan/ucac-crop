@@ -16,9 +16,9 @@ MANIFEST = RESULTS / "sha256.json"
 
 def sha256(path: Path) -> str:
     digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(block)
+    # Result tables are text artefacts. Normalising line endings keeps the
+    # content hash stable across Windows and POSIX Git checkouts.
+    digest.update(path.read_bytes().replace(b"\r\n", b"\n"))
     return digest.hexdigest()
 
 
