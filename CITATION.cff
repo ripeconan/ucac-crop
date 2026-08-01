@@ -5,6 +5,10 @@ type: software
 authors:
   - family-names: Wang
     given-names: Ran
+    orcid: "https://orcid.org/0000-0003-0188-3434"
+  - family-names: Xu
+    given-names: Pan
+    orcid: "https://orcid.org/0000-0002-3309-773X"
 repository-code: "https://github.com/ripeconan/ucac-crop"
 license: MIT
 version: 0.1.0
