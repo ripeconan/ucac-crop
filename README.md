@@ -79,17 +79,19 @@ ucac-audit-splits --help
 ## Evidence scope
 
 The included tables keep the experimental roles separate. NRW provides the
-geographically locked confirmation, Quinton supplies independent-field and
-year/seed robustness, CatCrops supplies mechanism and utility--safety analyses,
-and SandboxNL supplies a weak-effect/exact-fallback boundary. These populations
-are not pooled as interchangeable replications. The prospective NRW external-v3
-blind summary is included as a safety-preserving transfer diagnostic: its
-composite gate did not clear the predeclared margin over the branch-only
-ablation, so it is not labelled a complete-method confirmation.
+geographically locked hazard-specialisation confirmation, Quinton supplies
+independent-field and year/seed robustness, CatCrops supplies mechanism and
+utility--safety analyses, and SandboxNL supplies a weak-effect/exact-fallback
+boundary. These populations are not pooled as interchangeable replications.
+The prospective NRW external-v3 blind summary is a safety-preserving transfer
+diagnostic: its composite did not clear the predeclared margin over the
+branch-only ablation, so it is not labelled a complete-method confirmation.
 
-The compact result package also includes the role-aware cross-dataset map and
-the baseline-comparability matrix. Datasets without a previous-year history
+The compact result package also includes a role-aware cross-dataset map and a
+baseline-comparability matrix. Datasets without a previous-year history
 variable are not treated as positive evidence for the history-action estimand.
+Detailed freeze rules, hashes, and audit manifests are retained as
+reproducibility records rather than additional scientific claims.
 
 ## Citation
 
