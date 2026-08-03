@@ -74,6 +74,25 @@ def main() -> int:
     if len(gap) != 9:
         raise AssertionError(f"expected 9 dataset-seed gap rows, found {len(gap)}")
 
+    foregrounded = rows("foregrounded_audit_stats.csv")
+    by_id = {row["record_id"]: row for row in foregrounded}
+    required = {
+        "catcrops_2023_all_aucst_mean": 0.004170026919033972,
+        "catcrops_2023_all_wrong_mean": 0.013960436300505447,
+        "catcrops_n0_seed6_oof_auc": 0.9841623153864221,
+        "catcrops_n0_seed6_prevalence": 0.004326851629571201,
+        "nrw_external_v2_full_ordered_aucst": 0.019952265728629386,
+        "nrw_external_v2_full_ordered_wrong": -0.0018333333333333333,
+    }
+    for record_id, expected in required.items():
+        if record_id not in by_id:
+            raise AssertionError(f"missing foregrounded audit row: {record_id}")
+        close(float(by_id[record_id]["estimate"]), expected)
+    if "previous-differs (rotation) stratum" not in {
+        row["population"] for row in rows("figure1_catcrops_history_effects.csv")
+    }:
+        raise AssertionError("Figure 1 conditional estimand is not explicitly labelled")
+
     print(f"verified {len(manifest['files'])} files and headline result contracts")
     return 0
 

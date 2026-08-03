@@ -17,7 +17,11 @@ estimation.
 - `scripts/`: dataset-level training, export, confirmation, and audit entry points;
 - `tests/`: synthetic and contract tests for action legality, causal cutoffs,
   split isolation, calibration, and statistical summaries;
-- `results/paper/`: compact CSV tables used for the reported analyses;
+- `results/paper/`: compact CSV tables used for the reported analyses. The
+  `foregrounded_audit_stats.csv` contract contains the all-population CatCrops
+  stress-test means, the N0 scalar gate statistics, and the retrospective NRW
+  ordered-controller rows; `figure1_catcrops_history_effects.csv` explicitly
+  labels its conditional previous-differs stratum estimand;
 - `docs/`: data acquisition and reproduction notes.
 
 Raw satellite archives, posterior caches, and checkpoints are not redistributed.
