@@ -1,5 +1,5 @@
 Dataset,Release / licence,Sensors used,Years,Paper population,Classes,Evidence role,Primary provenance
-NRW crop sequences,Zenodo 15011155 v1.0.0 / CC BY 4.0,S2 primary; S1 development sensitivity,2019–2024 labels; 2024 external evaluation,"10,000 external-v2 parcels; 100 blocks",253 declared codes; official grouping,untouched geographic confirmation,geometry-qualified external-v2 summary
+NRW crop sequences,Zenodo 15011155 v1.0.0 / CC BY 4.0,S2 primary; S1 development sensitivity,2019–2024 labels; external-v2/v3 use 2024 declarations,"10,000 external-v2 parcels; 100 blocks",253 declared codes; official grouping,untouched hazard-specialisation evaluation,geometry-qualified external-v2 summary
 Quinton,public Zenodo archive; redistribution recheck pending,S2 pixel sets + geometry,2018–2020,"10,000 disjoint 2019; 20,720 identity-held-out 2020",frozen experiment class map,second-dataset confirmation + robustness,disjoint / fold / spatiotemporal manifests
 CatCrops,"official lightweight HDF5; GPL code, data rights recheck",10-band S2 + cloud probability,2022–2023,"162,280 source; 169,330 2023 all-target",21,mechanism and utility–safety frontier,protocol-v1 split SHA-256
 SandboxNL,Agricultural SandboxNL v1.0,orbit-aware S1,2017–2019,"50,000 stable units; 100,000 field-years",official HCAT4 mapping,cross-country development boundary,11-province frozen screen
