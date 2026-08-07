@@ -9,7 +9,7 @@ description = "Counterfactual action control for irreversible progressive crop r
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-authors = [{name = "Ran Wang"}, {name = "Pan Xu"}]
+authors = [{name = "Ran Wang"}, {name = "Jinghui Li"}, {name = "Wei Wang"}, {name = "Zhengyang Xu"}, {name = "Pan Xu"}]
 keywords = [
   "crop recognition",
   "satellite time series",
